@@ -1,0 +1,6 @@
+{
+    "model": {
+        "baseUrl": "http://localhost:11434",
+        "model": "qwen3.5:9b"
+    }
+}
